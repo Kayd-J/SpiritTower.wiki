@@ -1,1 +1,1 @@
-.
+![Arquitectura](https://user-images.githubusercontent.com/43079908/84976849-8d723a80-b0ee-11ea-9b51-8acc129080b4.png)
