@@ -1,0 +1,1 @@
+![Criticidad_UserStories](https://user-images.githubusercontent.com/43079908/85976198-2c245400-b997-11ea-97c4-ae0d575a2fbe.png)
