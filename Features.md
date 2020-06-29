@@ -87,3 +87,14 @@
 * Radio o Distancia de Visión
 * Definir la cantidad de iteraciones necesaria para que la mejora de los espectros sea notoria.
 * Insertar a los nuevos espectros mejorados a la población.
+### Objetos de Beneficio
+* Jarrones 
+  * Definir el espacio de interacción con el jugador
+  * Crear método de destrucción
+  * Asignar el la vida necesaria al jugador
+* Tesoros
+* Definir espacio de interacción con el jugador
+* Asignar tesoro aleatorio dentro de cada cofre
+* Definir dinámica de los tesoros
+* Otorgar puntos al jugador
+* Aumentar el contador de tesoros
