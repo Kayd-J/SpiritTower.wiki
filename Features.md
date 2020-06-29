@@ -93,8 +93,29 @@
   * Crear método de destrucción
   * Asignar el la vida necesaria al jugador
 * Tesoros
-* Definir espacio de interacción con el jugador
-* Asignar tesoro aleatorio dentro de cada cofre
-* Definir dinámica de los tesoros
-* Otorgar puntos al jugador
-* Aumentar el contador de tesoros
+  * Definir espacio de interacción con el jugador
+  * Asignar tesoro aleatorio dentro de cada cofre
+  * Definir dinámica de los tesoros
+  * Otorgar puntos al jugador
+  * Aumentar el contador de tesoros
+### Trampas
+* Asignar identificadores de entidades especiales
+* Asignar condicional si otra identidad se ubica en la misma posición
+* Enviar posiciones al cliente.
+### Enemigos Simples
+* Ojo espectral
+  * Definir rango de visión del ojo espectral
+  * Llamar a métodos de espectros para ser alertados
+  * Definir espacio en el que pueden ser dañados
+* Ratones
+  * Definir movimiento
+  * Definir frecuencia de movimiento
+  * Definir rango en que asustan a Espectros
+* ChuChu
+  * Investigar acerca del algoritmo Bresenham
+  * Definir orientación del enemigo
+  * Definir comportamiento del enemigo
+  * Aplicar algoritmos de Bresenham en su rango de visión
+  * Crear método de detección del jugador.
+  * Definir dinámica tras la detección del jugador
+
