@@ -10,3 +10,7 @@
 * Backtracking es una estrategia para encontrar soluciones a problemas que satisfacen restricciones, este algoritmo es una busqueda en profundidad.
 Durante la búsqueda, si se encuentra una alternativa incorrecta, la búsqueda retrocede hasta el paso anterior y toma la siguiente alternativa. Cuando se han terminado las posibilidades, se vuelve a la elección anterior y se toma la siguiente opción. De esta manera, se crea un árbol implícito, en el que cada nodo es un estado de la solución (solución parcial en el caso de nodos interiores o solución total en el caso de los nodos hoja). Este algoritmo es implementado por medio de recursividad.
 * En el caso de este proyecto se utiliza Backtracking para encontrar un camino de un punto inicial a un punto final dentro de una matriz formada por nodos. Backtracking va eligiendo nodos de forma aleatoria a partir del nodo inicial hasta llegar al punto final, si al tomar un nodo se topa con algún obstáculo o no se llega a la solución, se elimina dicho nodo del camino, da un paso atrás y toma otro nodo aleatorio. Los nodos que fueron eliminados del camino y fueron recorridos sin presentar solucion son agregados a una lista de "visitados" para evitar que se vuelvan a evaluar. Este proceso se repite de forma recursiva hasta encontrar el nodo final o hasta evaluar todos los nodos sin encontrar solución.
+
+**Breadcrumbing**
+-
+* Breadcrumbing es
