@@ -8,4 +8,8 @@ Se desarrollo una nueva estructura de datos dinámica llamada Matrix, la cual es
 
 **Node**
 -
-Se desarrollo un tipo de dato llamado Node, este posee distintos atributos en los cuales se almacenan datos deseados. Los nodos se utilizan para generar la estructura dinamica LinkedList. Posee metodos para obtener los datos almacenados y para modificarlos. Cada nodo posee una data de tipo Square y dos referencias al siguiente y nodo anterior.
+Se desarrollo un tipo de dato llamado Node, este posee distintos atributos en los cuales se almacenan datos deseados. Los nodos se utilizan para generar la estructura dinamica LinkedList. Posee metodos para obtener los datos almacenados y para modificarlos. Cada nodo posee una data de tipo Square y dos referencias al siguiente y anterior nodo.
+
+**LinkedList**
+-
+Se desarrollo una estructura dinámica llamada lista enlazada, esta estructura es utilizada para ingresar los nodos creados. La LinkedList posee variedad de metodos que permiten agregar, eliminar, modificar u obtener informacion de los nodos. Posee un atributo size el cual es un int que guarda el tamaño de la list, posee dos punteros head y tail los cuales indican el inicio y el final de lista.
