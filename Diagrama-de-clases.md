@@ -1,1 +1,1 @@
-![Clases](https://user-images.githubusercontent.com/43079908/84976849-8d723a80-b0ee-11ea-9b51-8acc129080b4.png)
+![UMLProyecto2](https://user-images.githubusercontent.com/26424509/87836810-90c42780-c84e-11ea-8592-45f7579cf79b.png)
