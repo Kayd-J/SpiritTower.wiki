@@ -8,14 +8,14 @@
 ## Proyecto II - Spirit Tower    
 
 
-**Profesor:**  
+***Profesor:***  
      Luis Diego Noguera Mena
 
-**Estudiantes:**  
-* Jarod de la O - 2018
-* Mario Haziel Gudiño - 20
-* Joseph Jiménez - 20
-* José Solano Mora - 2018102753
+***Estudiantes:***  
+* *Jarod de la O - 2018*
+* *Mario Haziel Gudiño - 20*
+* *Joseph Jiménez - 20*
+* *José Solano Mora - 2018102753*
 
 
 Julio, 2020
