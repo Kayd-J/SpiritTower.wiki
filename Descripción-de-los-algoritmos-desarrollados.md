@@ -19,7 +19,7 @@ Durante la búsqueda, si se encuentra una alternativa incorrecta, la búsqueda r
 
 **Breadcrumbing**
 -
-* Breadcrumbing es
+* Breadcrumbing es un algoritmo que utiliza "migas de pan" para rastrear un objetivo. En este caso breadcrumb sera aplicado al jugador, el cual sera rastreado por un enemigo una vez que es localizado. Los pasos o nodos que realiza el jugador son guardados en una lista, estos nodos guardados son las "migas de pan" que va a ir siguiendo el enemigo hasta dar con el jugador o perderlo de vista.
 
 
 **Algorítmo Genético**
