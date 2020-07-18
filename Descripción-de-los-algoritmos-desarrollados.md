@@ -24,6 +24,35 @@ Durante la búsqueda, si se encuentra una alternativa incorrecta, la búsqueda r
 
 **Algorítmo Genético**
 -
-<p align="center"> 
-<img src="">
-</p>
+* Un algorítmo genético es utilizado muchas veces para modelado de progreso basado en ciertos parametros definidos (función Fitness). De modo que se pueda apreciar un avance y eventualmente llegar al caso óptimo planteado o al menos uno muy cercano. Este algorítmo es muy configurable, pues el comportamiento del algorítmo depende de la función definida, misma que puede ser editada a conveniencia.
+* En este proyecto un algorítmo genético fue utilizado para el modelado de progresión en el nivel de dificultad de los espectros a lo largo de los cuatro niveles a superar por el jugador. 
+
+Con el fin de demostrar un progrso en las habilidades de los espectros se utilizaron las siguientes características:
+
+> Rango de visión: Rango en el que un espectro puede detectar al jugador 
+
+> Velocidad de persecución: Velocidad con la que un espectro se mueve en modo "persecución"
+
+> Velocidad de búsqueda: Velocidad con la que un espectro se mueve en modo "búsqueda"
+
+Estas tres características son tratadas como valores del `0` al `7`, pues el algorítmo trabaja con bits y el valor máximo que puede ser representado con `3` bits es el `7`.
+
+Para la creación de la primera generación el algoritmo crea enemigos con características aleatorias no mayores a `2`
+
+Como en el juego siempre existirán exactamente `3` espectros para cada nivel, entonces se crean `3` listas de espectros que funcionarán como poblaciones, estas poblaciones nunca interaccionan entre sí (Los individuos que se reproducen pertenecen siempre a la misma población).
+
+Todo este algorítmo es manejado mediante una clase llamada **Breeder** *Criador en inglés.* Mismo que a su vez evalua la población y envía al mejor enemigo al templo.
+
+De este modo modemos decir que a grandes rasgos el algorítmo funciona en `8` pasos:
+
+1. Tras haber realizado un ciclo de juego se cruza la población de modo que se duplica.
+2. Al momento del cruce se toman los números que representan las `3` características y se transforman a bits para formar los genes de los padres.
+3. Se toma la primera y segunda mitad de ambos padres y se recombinan para formar dos individuos.
+4. Luego de esto se evalua una probabilidad del `5%` de que ocurra una mutación (Se cambia un bit en los genes), así como una probabilidad del `3%` de que ocurra una inversión (se cambia una cadena de tres bits en los genes). 
+5. Se evalua la població según el la funci+on Fitness definida (Suma de las tres características principales)
+6. La mitad menos óptima es descartada, para que así el tamaño de la población permanezca constante.
+7. El mejor individuo es enviado al templo.
+8. El ciclo se repite.
+
+*Nota: Al ser tres espectros por nivel el algoritmo es ejecutado tres veces en cada ciclo.*
+
