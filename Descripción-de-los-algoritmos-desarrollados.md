@@ -27,7 +27,7 @@ Durante la búsqueda, si se encuentra una alternativa incorrecta, la búsqueda r
 * Un algorítmo genético es utilizado muchas veces para modelado de progreso basado en ciertos parametros definidos (función Fitness). De modo que se pueda apreciar un avance y eventualmente llegar al caso óptimo planteado o al menos uno muy cercano. Este algorítmo es muy configurable, pues el comportamiento del algorítmo depende de la función definida, misma que puede ser editada a conveniencia.
 * En este proyecto un algorítmo genético fue utilizado para el modelado de progresión en el nivel de dificultad de los espectros a lo largo de los cuatro niveles a superar por el jugador. 
 
-Con el fin de demostrar un progrso en las habilidades de los espectros se utilizaron las siguientes características:
+Con el fin de demostrar un progreso en las habilidades de los espectros se utilizaron las siguientes características:
 
 > Rango de visión: Rango en el que un espectro puede detectar al jugador 
 
