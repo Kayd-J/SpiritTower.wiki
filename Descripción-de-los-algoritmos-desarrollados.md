@@ -20,3 +20,10 @@ Durante la búsqueda, si se encuentra una alternativa incorrecta, la búsqueda r
 **Breadcrumbing**
 -
 * Breadcrumbing es
+
+
+**Algorítmo Genético**
+-
+<p align="center"> 
+<img src="">
+</p>
