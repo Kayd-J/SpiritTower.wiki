@@ -14,7 +14,7 @@
 ***Estudiantes:***  
 * *Jarod de la O - 2018*
 * *Mario Gudiño Rovira - 2017106391*
-* *Joseph Jiménez - 20*
+* *Joseph Jiménez - 2016133677*
 * *José Solano Mora - 2018102753*
 
 
