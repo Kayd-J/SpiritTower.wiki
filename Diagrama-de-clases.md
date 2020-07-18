@@ -1,1 +1,1 @@
-![UMLProyecto2 (1)](https://user-images.githubusercontent.com/26424509/87837847-3b8a1500-c852-11ea-9f7f-e27f05e0c728.png)
+![UMLProyecto2](https://user-images.githubusercontent.com/26424509/87845295-49a45980-c883-11ea-9e37-c40811d2ef9b.png)
